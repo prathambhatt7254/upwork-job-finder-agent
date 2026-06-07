@@ -1,0 +1,4 @@
+agno
+anthropic
+python-dotenv
+ddgs
